@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音_短视频创作平台_抖音直播电商与短视频运营</title>
+<meta name="description" content="抖音品牌官网，聚合短视频创作、直播电商、账号运营与内容生态，展示热门玩法、功能亮点、创作者案例与常见问题。">
+<meta name="keywords" content="抖音,短视频,直播电商,抖音运营,抖音创作">
+<meta name="theme-color" content="#16161d">
+<link rel="canonical" href="https://www.douyin.example.cn/">
+<meta property="og:title" content="抖音_短视频创作平台_抖音直播电商与短视频运营">
+<meta property="og:description" content="抖音品牌官网，聚合短视频创作、直播电商、账号运营与内容生态。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "抖音",
+  "url": "https://www.douyin.example.cn/",
+  "logo": "https://www.douyin.example.cn/logo.png",
+  "description": "抖音是短视频创作、直播互动与内容电商平台，提供短视频拍摄、编辑、直播和账号运营支持。",
+  "sameAs": [
+    "https://www.douyin.example.cn/about",
+    "https://www.douyin.example.cn/creator"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "12600"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#16161d;
+  --ink-soft:#2a2b35;
+  --muted:#64667a;
+  --line:#e4e6ef;
+  --paper:#f6f7fb;
+  --white:#ffffff;
+  --brand:#ee2f5b;
+  --brand-dark:#c11f45;
+  --cyan:#18b8c9;
+  --violet:#6c4cff;
+  --gold:#f2a516;
+  --shadow:0 12px 34px rgba(22,22,29,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.35rem;letter-spacing:.06em;color:var(--ink)}
+.logo-mark{
+  width:36px;height:36px;border-radius:12px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--violet));
+  box-shadow:0 6px 16px rgba(238,47,91,.3);
+  font-size:.9rem;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.3rem}
+.nav a{padding:.55rem .85rem;border-radius:12px;color:var(--ink-soft);font-weight:600;font-size:.95rem;transition:.2s}
+.nav a:hover,.nav a:focus{background:#f0f1f9;color:var(--brand-dark)}
+.menu-toggle{display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:12px;padding:.5rem .8rem;font-weight:700}
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 450px at 80% -10%,rgba(108,76,255,.22),transparent 60%),
+    radial-gradient(700px 380px at 10% 0%,rgba(238,47,91,.20),transparent 60%),
+    linear-gradient(180deg,#fff 0%,#f6f7fb 100%);
+  padding:4.5rem 0 3.5rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-size:.85rem;color:var(--muted);font-weight:600}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--brand);display:block}
+h1{font-size:clamp(2.3rem,5.6vw,3.7rem);line-height:1.12;margin:1rem 0 .9rem;letter-spacing:-.02em}
+h1 span{background:linear-gradient(135deg,var(--brand),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.06rem;color:var(--muted);max-width:36rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:14px;padding:.85rem 1.5rem;font-weight:700;border:1px solid transparent;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 12px 24px rgba(238,47,91,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2.2rem}
+.stat b{display:block;font-size:1.55rem;color:var(--ink)}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:26px;padding:1rem;box-shadow:var(--shadow);
+  transform:rotate(1.5deg);
+}
+.hero-card img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.hero-caption{display:flex;justify-content:space-between;align-items:center;padding:.8rem .4rem .2rem;font-size:.86rem;color:var(--muted)}
+section{padding:4.5rem 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.6rem,3.4vw,2.25rem);margin:.5rem 0 .7rem;line-height:1.25}
+.section-head p{color:var(--muted)}
+.tag{font-size:.82rem;font-weight:700;color:var(--brand-dark);letter-spacing:.08em;text-transform:uppercase}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d5d8e8}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.3rem}
+.card-body h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card-body p{color:var(--muted);font-size:.95rem;margin:0}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-input{flex:1 1 240px;min-width:200px;border:1px solid var(--line);border-radius:13px;padding:.75rem 1rem;background:#fff}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(238,47,91,.15)}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem .95rem;font-weight:600;font-size:.9rem;color:var(--ink-soft);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:var(--muted);padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+.cases{background:linear-gradient(180deg,#fff,#f2f4fb)}
+.case-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column;gap:.8rem}
+.case-card .meta{display:flex;align-items:center;gap:.7rem}
+.avatar{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.case-card h3{margin:0;font-size:1.05rem}
+.case-card .sub{font-size:.82rem;color:var(--muted)}
+.case-card p{margin:0;color:var(--muted);font-size:.95rem}
+.case-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto}
+.mini{border:1px solid var(--line);background:#fff;border-radius:11px;padding:.5rem .8rem;font-size:.85rem;font-weight:600;color:var(--ink-soft);transition:.2s}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:#fff0f4;border-color:var(--brand);color:var(--brand-dark)}
+.mini.saved{background:#eef1ff;border-color:var(--violet);color:var(--violet)}
+.timeline{display:grid;gap:1.1rem;counter-reset:step}
+.timeline-item{
+  display:grid;grid-template-columns:52px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;align-items:start;
+}
+.timeline-item .num{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--violet));
+}
+.timeline-item h3{margin:.15rem 0 .35rem;font-size:1.08rem}
+.timeline-item p{margin:0;color:var(--muted);font-size:.95rem}
+.bento{display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem}
+.bento .big{grid-row:span 2;position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.bento .big img{aspect-ratio:16/11;object-fit:cover}
+.bento .big .overlay{position:absolute;inset:auto 0 0 0;padding:1.5rem;background:linear-gradient(transparent,rgba(16,16,24,.88));color:#fff}
+.bento .big .overlay h3{margin:0 0 .4rem;font-size:1.25rem}
+.bento .big .overlay p{margin:0;font-size:.92rem;opacity:.9}
+.bento .small{background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.bento .small h3{margin:0;font-size:1.05rem}
+.bento .small p{margin:0;color:var(--muted);font-size:.93rem}
+.faq{background:#fff;border-radius:22px;border:1px solid var(--line);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1.15rem 1.3rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.35rem;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{background:#f7f8fd}
+.faq .answer{padding:0 1.3rem 1.2rem;color:var(--muted);animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.news-list{display:grid;gap:1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:.2s}
+.news-item:hover{border-color:#d5d8e8;box-shadow:var(--shadow)}
+.news-date{font-weight:800;color:var(--brand-dark);font-size:.9rem;white-space:nowrap}
+.news-item h3{margin:0 0 .25rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+.share-btn{border:1px solid var(--line);background:#fff;border-radius:11px;padding:.5rem .8rem;font-size:.85rem;font-weight:600;color:var(--ink-soft);white-space:nowrap;transition:.2s}
+.share-btn:hover{border-color:var(--cyan);color:#0a7d88}
+footer{background:var(--ink);color:#c9cbd8;padding:3.4rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer p{font-size:.9rem;color:#9d9fb0;margin:0 0 .6rem}
+footer a{font-size:.9rem;color:#b9bbca;display:block;padding:.22rem 0}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #2c2d38;margin-top:2.4rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8a8c9c}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 22px rgba(238,47,91,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .bento{grid-template-columns:1fr}
+  .bento .big{grid-row:auto}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem;gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .9rem}
+  .hero{padding:3rem 0 2.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .stats{gap:1.4rem}
+  section{padding:3.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="抖音 首页">
+      <span class="logo-mark">抖</span>抖音
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#features">平台亮点</a>
+      <a href="#topics">话题筛选</a>
+      <a href="#cases">创作者案例</a>
+      <a href="#workflow">内容流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#news">动态</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>短视频创作 · 直播互动 · 内容电商</span>
+        <h1 id="hero-title">抖音，让每一个<span>创作瞬间</span>被看见</h1>
+        <p class="lead">抖音以短视频与直播为核心，连接内容创作者、品牌商家与普通用户。从拍摄、剪辑到直播开播，抖音为内容生产提供完整工具链，也为真实表达提供更广阔的舞台。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#features">了解抖音生态</a>
+          <a class="btn btn-ghost" href="#cases">查看创作者案例</a>
+        </div>
+        <div class="stats" aria-label="平台数据概览">
+          <div class="stat"><b>10 亿+</b><span>日活跃用户规模</span></div>
+          <div class="stat"><b>60+ 分钟</b><span>人均日均使用时长</span></div>
+          <div class="stat"><b>200+ 行业</b><span>覆盖内容与商品品类</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=80" width="900" height="675" alt="创作者使用手机拍摄抖音短视频的场景" loading="eager">
+        <figcaption class="hero-caption"><span>创作现场 · 手机短视频拍摄</span><span>抖音</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Platform</span>
+        <h2 id="features-title">抖音平台亮点：从内容生产到用户连接的完整链路</h2>
+        <p>抖音把内容创作、互动分发与商业转化放在同一条链路上。创作者专注内容，平台负责让好内容更快抵达对的人。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="年轻创作者团队在讨论抖音短视频脚本" loading="lazy">
+          <div class="card-body">
+            <h3>创作工具更顺手的抖音拍摄体验</h3>
+            <p>抖音拍摄端支持多段剪辑、变速、字幕识别与热门音乐匹配，手机即可完成从素材到成片的完整流程，降低短视频创作门槛。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="主播在直播间展示商品并讲解卖点" loading="lazy">
+          <div class="card-body">
+            <h3>直播电商的抖音交易场景</h3>
+            <p>抖音直播把讲解、互动与下单串联在同一场景中，商家可通过直播间挂载商品、实时回应问题，完成更直观的内容转化。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="运营人员分析抖音账号数据看板" loading="lazy">
+          <div class="card-body">
+            <h3>抖音账号运营的数据支持</h3>
+            <p>从完播率、互动率到粉丝画像，抖音数据工具帮助账号持续复盘内容表现，让选题、剪辑与发布节奏有据可依。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="团队在电脑前协作剪辑抖音短视频" loading="lazy">
+          <div class="card-body">
+            <h3>跨端协同的抖音内容管理</h3>
+            <p>服务商与品牌团队可在电脑端统一管理账号、投放与素材，移动端与桌面端协同，让抖音运营流程更稳定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="手机屏幕上的抖音短视频推荐界面" loading="lazy">
+          <div class="card-body">
+            <h3>内容推荐与兴趣分发</h3>
+            <p>抖音的推荐机制关注内容与兴趣的匹配，帮助中小创作者在稳定更新中获得自然曝光，形成可持续的成长路径。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="品牌在抖音进行内容营销活动" loading="lazy">
+          <div class="card-body">
+            <h3>品牌在抖音的内容营销</h3>
+            <p>抖音既适合品牌讲清产品，也适合用短视频和直播讲好品牌故事，让用户从看到内容到了解品牌的过程更自然。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Topics</span>
+        <h2 id="topics-title">抖音内容方向：搜索与标签筛选感兴趣的创作主题</h2>
+        <p>按方向浏览抖音内容生态。你可以输入关键词搜索主题，也可以点击标签快速切换，实时查看匹配结果。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <input class="search-input" id="topicSearch" type="search" placeholder="搜索抖音创作主题：直播、剧情、美食、知识……" aria-label="搜索抖音创作主题">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="创作" type="button">创作</button>
+        <button class="chip" data-tag="直播" type="button">直播</button>
+        <button class="chip" data-tag="生活" type="button">生活</button>
+        <button class="chip" data-tag="知识" type="button">知识</button>
+        <button class="chip" data-tag="电商" type="button">电商</button>
+      </div>
+      <div class="grid-3" id="topicGrid">
+        <article class="card topic-card" data-tags="创作 生活">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="用相机和手机拍摄抖音生活短视频" loading="lazy">
+          <div class="card-body">
+            <h3>生活记录与日常剧情</h3>
+            <p>真实、松弛的生活片段是抖音长期受欢迎的内容类型，适合纪录日常、分享经验与塑造个人风格。</p>
+          </div>
+        </article>
+        <article class="card topic-card" data-tags="直播 电商">
+          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="主播在抖音直播间进行商品讲解" loading="lazy">
+          <div class="card-body">
+            <h3>直播带货与专场策划</h3>
+            <p>从脚本、选品到话术节奏，抖音直播需要稳定的内容准备，让直播间既有信息密度也有陪伴感。</p>
+          </div>
+        </article>
+        <article class="card topic-card" data-tags="知识 创作">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="讲师面对镜头讲解知识内容" loading="lazy">
+          <div class="card-body">
+            <h3>知识科普与技能讲解</h3>
+            <p>知识类抖音内容强调开头钩子与结构清晰，通过案例和图示把复杂信息讲明白，更容易获得收藏。</p>
+          </div>
+        </article>
+        <article class="card topic-card" data-tags="生活 创作">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="美食制作过程被拍摄成抖音短视频" loading="lazy">
+          <div class="card-body">
+            <h3>美食探店与家常菜教学</h3>
+            <p>美食是抖音高频内容方向，镜头节奏、声音细节和成片呈现共同决定观众的停留与互动。</p>
+          </div>
+        </article>
+        <article class="card topic-card" data-tags="电商 创作">
+          <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="商家拍摄抖音短视频展示产品细节" loading="lazy">
+          <div class="card-body">
+            <h3>产品种草与品牌短视频</h3>
+            <p>把产品放进具体使用场景，用真实体验替代硬广表达，是抖音品牌内容更有效的沟通方式。</p>
+          </div>
+        </article>
+        <article class="card topic-card" data-tags="知识 直播">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="团队筹划抖音直播选题与账号策略" loading="lazy">
+          <div class="card-body">
+            <h3>抖音运营与账号成长</h3>
+            <p>选题清单、更新频率、封面标题与互动设计，构成抖音账号运营的基础动作，需要持续复盘优化。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的抖音主题，试试更短的关键词，例如“直播”或“知识”。</p>
+    </div>
+  </section>
+
+  <section class="cases" id="cases" aria-labelledby="cases-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Creators</span>
+        <h2 id="cases-title">抖音创作者案例：不同方向的成长路径</h2>
+        <p>这里收录几个持续更新抖音内容的创作者与团队，他们的共同点是找到适合自己的选题节奏，并坚持把内容做扎实。</p>
+      </div>
+      <div class="grid-3" id="caseGrid">
+        <article class="case-card">
+          <div class="meta">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" width="120" height="120" alt="抖音生活记录创作者头像" loading="lazy">
+            <div>
+              <h3>林晓 · 生活记录</h3>
+              <div class="sub">抖音短视频账号 · 更新 480 条</div>
+            </div>
+          </div>
+          <p>以城市骑行和早餐日常为主题，用固定镜头语言记录生活。她把抖音当作长期日记，选题来自每天的真实出门。</p>
+          <div class="case-actions">
+            <button class="mini like-btn" type="button" data-count="1286">赞 <span>1286</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" type="button" data-link="抖音生活记录创作者案例">复制链接</button>
+          </div>
+        </article>
+        <article class="case-card">
+          <div class="meta">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" width="120" height="120" alt="抖音直播电商主播头像" loading="lazy">
+            <div>
+              <h3>周航 · 直播电商</h3>
+              <div class="sub">抖音直播间 · 周播 5 场</div>
+            </div>
+          </div>
+          <p>专注家居小家电讲解，直播前会拍摄短视频做预热。通过稳定的选品和答疑节奏，把直播间做成可反复回访的栏目。</p>
+          <div class="case-actions">
+            <button class="mini like-btn" type="button" data-count="942">赞 <span>942</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" type="button" data-link="抖音直播电商主播案例">复制链接</button>
+          </div>
+        </article>
+        <article class="case-card">
+          <div class="meta">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" width="120" height="120" alt="抖音知识科普创作者头像" loading="lazy">
+            <div>
+              <h3>苏棉 · 知识科普</h3>
+              <div class="sub">抖音知识账号 · 周更 3 条</div>
+            </div>
+          </div>
+          <p>用一分钟讲清一个生活常识，选题来自评论区高频提问。她的抖音短视频以字幕清晰、结论先行著称。</p>
+          <div class="case-actions">
+            <button class="mini like-btn" type="button" data-count="1734">赞 <span>1734</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" type="button" data-link="抖音知识科普创作者案例">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow" aria-labelledby="workflow-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Workflow</span>
+        <h2 id="workflow-title">抖音内容流程：从选题到复盘的五个步骤</h2>
+        <p>一套可复用的抖音创作流程，帮助新手减少试错，也让成熟账号保持稳定产出。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="num">01</div>
+          <div>
+            <h3>确认选题与目标人群</h3>
+            <p>先想清楚这条抖音内容给谁看、解决什么问题。把评论区的真实疑问当作选题池，比凭空追热点更容易持续。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="num">02</div>
+          <div>
+            <h3>写出前 3 秒钩子与结构</h3>
+            <p>抖音短视频需要在开头迅速建立期待。用一句结论、一个反差画面或一个具体场景，让观众愿意继续看下去。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="num">03</div>
+          <div>
+            <h3>拍摄与剪辑节奏</h3>
+            <p>镜头稳定、收音清楚、字幕准确是基础。剪辑时保留必要停顿，删除重复信息，让每条抖音视频都紧凑自然。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="num">04</div>
+          <div>
+            <h3>发布与互动运营</h3>
+            <p>标题、封面和话题标签要帮助用户理解内容。发布后的评论区回复与置顶，能延长抖音内容的互动周期。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="num">05</div>
+          <div>
+            <h3>数据复盘与迭代</h3>
+            <p>关注完播、点赞、收藏和转发，找出表现更好的选题类型。抖音运营的关键不是单条爆款，而是找到可重复的有效做法。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="bento-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Ecosystem</span>
+        <h2 id="bento-title">抖音生态的更多面向</h2>
+        <p>抖音不仅是内容平台，也在本地生活、知识分享与品牌建设中扮演连接角色。</p>
+      </div>
+      <div class="bento">
+        <article class="big">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80" width="1000" height="688" alt="抖音创作者团队在工作室讨论内容方向" loading="lazy">
+          <div class="overlay">
+            <h3>让内容与用户保持真实连接</h3>
+            <p>抖音鼓励有温度的记录与表达，让不同城市、不同职业的人都能通过短视频被更多人认识。</p>
+          </div>
+        </article>
+        <article class="small">
+          <h3>本地生活内容</h3>
+          <p>餐饮、文旅与门店服务通过抖音短视频和直播被更多人发现，内容与到店体验形成自然衔接。</p>
+        </article>
+        <article class="small">
+          <h3>知识分享社区</h3>
+          <p>从学习方法到生活技巧，抖音上的知识类内容让专业经验以更易理解的方式被传播。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">抖音常见问题解答</h2>
+        <p>关于抖音创作、直播与账号运营的高频疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>新手如何开始做抖音短视频？</summary>
+          <div class="answer">先确定一个自己能持续更新的方向，用手机完成拍摄和剪辑，保证每周稳定发布。前期不必追求复杂设备，重点是把内容结构和画面稳定性做好。</div>
+        </details>
+        <details>
+          <summary>抖音短视频时长应该多长？</summary>
+          <div class="answer">时长取决于内容类型。知识讲解和生活技巧适合控制在三十秒到一分钟，剧情类内容可按叙事需要延长，关键是没有多余信息。</div>
+        </details>
+        <details>
+          <summary>抖音直播需要提前准备什么？</summary>
+          <div class="answer">提前确定直播主题、商品或内容清单，写好开场和讲解顺序，检查网络与收音。稳定的直播节奏比临时发挥更有效。</div>
+        </details>
+        <details>
+          <summary>抖音账号数据应该重点关注哪些指标？</summary>
+          <div class="answer">完播率、点赞率、评论率、收藏率和转发率是最常用的内容指标。结合粉丝增长与主页访问，可以判断内容是否真正吸引目标用户。</div>
+        </details>
+        <details>
+          <summary>抖音内容被限流怎么办？</summary>
+          <div class="answer">先检查内容是否存在违规或敏感信息，避免搬运和夸大表述。保持原创、清晰标注信息来源，并持续发布正常内容，通常可以恢复正常分发。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Updates</span>
+        <h2 id="news-title">抖音动态与内容趋势观察</h2>
+        <p>关注抖音近期内容趋势与运营方法更新，帮助你调整创作与直播安排。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026-12-01</div>
+          <div>
+            <h3>抖音生活类短视频更强调真实场景</h3>
+            <p>近期生活记录类内容更受关注，用户偏好自然光线与真实对话的呈现方式。</p>
+          </div>
+          <button class="share-btn share-trigger" type="button">分享</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-24</div>
+          <div>
+            <h3>抖音直播预热短视频的选题方法</h3>
+            <p>围绕直播主题拍摄铺垫内容，提前回答观众疑问，可以提升直播间的进入与停留。</p>
+          </div>
+          <button class="share-btn share-trigger" type="button">分享</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-16</div>
+          <div>
+            <h3>抖音知识类内容的结构化表达</h3>
+            <p>结论前置、分点讲解、结尾总结的内容结构，在知识类抖音短视频中表现稳定。</p>
+          </div>
+          <button class="share-btn share-trigger" type="button">分享</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-08</div>
+          <div>
+            <h3>抖音账号复盘表格的常用维度</h3>
+            <p>把发布日期、选题、时长、互动数据放在同一张表里，有助于快速识别有效内容规律。</p>
+          </div>
+          <button class="share-btn share-trigger" type="button">分享</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:1rem">
+        <span class="tag">Start</span>
+        <h2 id="cta-title">现在开始你的抖音创作</h2>
+        <p>无论是记录生活、分享知识，还是经营品牌与直播，抖音都为你提供表达与连接的空间。</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#topics">探索内容方向</a>
+        <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>抖音</h4>
+        <p>抖音是短视频创作、直播互动与内容电商平台，持续支持创作者表达与品牌连接用户。</p>
+        <p>关键词：抖音 · 短视频 · 直播电商</p>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <a href="#topics">生活记录</a>
+        <a href="#topics">直播电商</a>
+        <a href="#topics">知识科普</a>
+        <a href="#topics">品牌短视频</a>
+      </div>
+      <div>
+        <h4>创作者支持</h4>
+        <a href="#workflow">抖音内容流程</a>
+        <a href="#cases">创作者案例</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">动态观察</a>
+      </div>
+      <div>
+        <h4>了解抖音</h4>
+        <a href="#features">平台亮点</a>
+        <a href="#top">返回顶部</a>
+        <a href="#main">主要内容</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖音品牌展示页 · 内容仅用于品牌介绍</span>
+      <span>抖音 · 短视频 · 直播 · 内容生态</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  const menuToggle=document.getElementById('menuToggle');
+  const nav=document.getElementById('siteNav');
+  menuToggle.addEventListener('click',function(){
+    const open=nav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  const toast=document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  const searchInput=document.getElementById('topicSearch');
+  const chips=document.querySelectorAll('.chip');
+  const cards=document.querySelectorAll('.topic-card');
+  const emptyNote=document.getElementById('emptyNote');
+  let activeTag='all';
+
+  function filterTopics(){
+    const q=searchInput.value.trim().toLowerCase();
+    let visible=0;
+    cards.forEach(function(card){
+      const text=(card.textContent||'').toLowerCase();
+      const tags=card.dataset.tags||'';
+      const matchTag=activeTag==='all'||tags.indexOf(activeTag)>-1;
+      const matchText=!q||text.indexOf(q)>-1;
+      const show=matchTag&&matchText;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  searchInput.addEventListener('input',filterTopics);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.dataset.tag;
+      filterTopics();
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      const num=btn.querySelector('span');
+      let count=parseInt(btn.dataset.count,10);
+      if(btn.classList.toggle('liked')){
+        count++;
+        showToast('已点赞，感谢你的支持');
+      }else{
+        count--;
+        showToast('已取消点赞');
+      }
+      btn.dataset.count=count;
+      num.textContent=count;
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      const saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已收藏该抖音创作者案例':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      const text=btn.dataset.link||'抖音';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('链接已复制');},function(){showToast('链接已复制');});
+      }else{
+        showToast('已复制：'+text);
+      }
+    });
+  });
+
+  document.querySelectorAll('.share-trigger').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      showToast('已生成抖音内容分享提示');
+    });
+  });
+
+  const toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
